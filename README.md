@@ -1,18 +1,96 @@
-# 💫 About Me:
-Estudiante de los últimos ciclos de la carrera de **Desarrollo de Software en SENATI**. Mi enfoque principal y lo que más me apasiona es el **desarrollo Backend**, área en la que dedico la mayor parte de mi tiempo construyendo lógica de negocio, APIs y estructurando bases de datos utilizando herramientas como Java (Spring Boot), PHP (Laravel) y TypeScript/JavaScript (Node.js). <br><br>Para complementar mis proyectos y no depender únicamente del backend, he adquirido **conocimientos prácticos en el Frontend**, lo que me permite maquetar y dar vida a interfaces de usuario funcionales utilizando React, Next.js y componentes modernos como Shadcn/ui.<br><br>Además de escribir código, me gusta entender el "por qué" de las cosas. Por ello, vengo estudiando de forma **teórica los fundamentos de Arquitectura de Software** (Clean, Hexagonal, Monolitos Modulares y Microservicios), con el objetivo de empezar a implementar estas buenas prácticas en mis proyectos conforme sigo creciendo profesionalmente.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/adrian-matias-huertas-dueñas-a875023b9) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:AdrianMatiasH@hotmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AdrianMatias58&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=AdrianMatias58&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AdrianMatias58&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
+<h1 align="center">Hola, soy Adrian Huertas 👋</h1>
+ 
+<p align="center">
+  <b>Backend Developer</b> · Java & Spring Boot (WebFlux, RxJava) · TypeScript & NestJS<br/>
+  Microservicios · Arquitectura Hexagonal · Clean Architecture
+</p>
+ 
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Lima,_Perú-555?style=for-the-badge" alt="Lima, Perú"/>
+  <a href="https://www.linkedin.com/in/TU-USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+ 
 ---
-[![](https://komarev.com/ghpvc/?username=AdrianMatias58&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+## 🧑‍💻 Sobre mí
+ 
+Desarrollador de software enfocado en el **backend**, especializado en diseñar arquitecturas **escalables, desacopladas y limpias** (Hexagonal, Clean Architecture y Monolito Modular) y en la **modernización progresiva de monolitos hacia microservicios**.
+ 
+Transformo requerimientos de negocio en sistemas robustos con **Java 21 (Spring Boot)** y **TypeScript (Node.js, NestJS)**, construyendo APIs REST de alto rendimiento y aplicando programación reactiva con **RxJava** y **WebFlux**. Trabajo con bases de datos relacionales y NoSQL, autenticación con JWT y protección de datos sensibles mediante cifrado y enmascaramiento.
+ 
+- 💼 Backend Developer en **J&P Periféricos S.A.C.** (desde agosto 2024)
+- 🎓 Profesional Técnico en Desarrollo de Software — **SENATI**
+- 🌱 Explorando: **Kubernetes**, **Grafana** y **Quarkus** (Panache, `Uni` y `Multi`)
+ 
+---
+ 
+## 🛠️ Stack técnico
+ 
+**Java / Spring**
+ 
+![Java](https://skillicons.dev/icons?i=java,spring,maven,gradle)
+&nbsp;![Spring WebFlux](https://img.shields.io/badge/WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![RxJava](https://img.shields.io/badge/RxJava-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![R2DBC](https://img.shields.io/badge/R2DBC-6DB33F?style=flat-square)
+ 
+**TypeScript / Node.js**
+ 
+![TypeScript](https://skillicons.dev/icons?i=ts,nodejs,nestjs,prisma)
+&nbsp;![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+ 
+**Bases de datos, mensajería y nube**
+ 
+![DBs](https://skillicons.dev/icons?i=postgres,mongodb,kafka,azure)
+&nbsp;![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+ 
+**Testing y herramientas**
+ 
+![Tools](https://skillicons.dev/icons?i=docker,git,github,postman,jest)
+ 
+**En aprendizaje**
+ 
+![Learning](https://skillicons.dev/icons?i=kubernetes,grafana)
+&nbsp;![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white)
+ 
+---
+ 
+## 🏗️ Arquitectura y diseño
+ 
+| Categoría | Detalle |
+|---|---|
+| **Estilos** | Monolito Modular · Microservicios · Arquitectura Hexagonal (Ports & Adapters) · Clean Architecture |
+| **Patrones de diseño** | Singleton · Builder · Factory · Adapter · Strategy |
+| **Patrones de microservicios** | DDD · Strangler Fig · CQRS · SAGA · API Gateway · Pub/Sub · Circuit Breaker |
+| **Seguridad** | JWT · cifrado simétrico y asimétrico · Always Encrypted · ofuscación de datos |
+| **Azure** | Azure SQL · API Management · Key Vault · AKS |
+ 
+---
+ 
+## 🚀 Proyectos destacados
+ 
+### 💰 Sistema de Gestión de Nómina y Planillas
+`Java` `Spring Boot` `PostgreSQL` `Monolito Modular` `Arquitectura Hexagonal`
+ 
+Levantamiento de requerimientos y modelado del esquema relacional para el cálculo de remuneraciones, descuentos y beneficios laborales. Módulos construidos como monolito modular con fronteras claras entre dominios para facilitar su escalabilidad, más soporte continuo y optimización de consultas SQL.
+ 
+### 🔄 Migración de Módulo de Facturación Legacy a Microservicios
+`Java` `Spring Boot` `PHP 8.2 / Laravel 7` `Strangler Fig` `Base de datos compartida`
+ 
+Migración progresiva de un módulo crítico desde un monolito legacy (PHP 8.2 / Laravel 7) hacia un microservicio independiente en Java con Spring, operando sobre la misma base de datos del monolito original para garantizar continuidad operativa.
+ 
+---
+ 
+## 🤝 Habilidades blandas
+ 
+Pensamiento crítico · Trabajo en equipo · Adaptabilidad · Responsabilidad · Profesionalismo · Inteligencia emocional
+ 
+---
+ 
+<p align="center">
+  💬 ¿Hablamos de backend, arquitectura o migración a microservicios? ¡Escríbeme por LinkedIn!
+</p>
+ 
